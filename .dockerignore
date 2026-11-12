@@ -1,0 +1,8 @@
+.git
+Week-1
+notebooks
+reports
+tests
+models
+**/__pycache__
+*.egg-info

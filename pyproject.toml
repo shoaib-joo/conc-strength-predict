@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concrete-strength"
+version = "0.1.0"
+description = "Kernel and instance-based regression (KNN, SVR, NuSVR) for concrete compressive strength, with conformal prediction intervals."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas>=2.0",
+    "scipy",
+    "scikit-learn>=1.4",
+    "joblib",
+    "matplotlib",
+    "seaborn",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "shap", "tqdm"]
+serve = ["fastapi", "uvicorn", "streamlit"]
+dev = ["pytest", "httpx"]
+
+[project.scripts]
+concrete-strength = "concrete_strength.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

@@ -1,1 +1,23 @@
+# coursework scratch
 Week-1/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# trained models are build artefacts: recreate with `concrete-strength train`
+models/*
+!models/.gitkeep
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

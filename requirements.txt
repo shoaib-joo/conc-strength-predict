@@ -1,9 +1,3 @@
-numpy
-pandas
-scipy
-scikit-learn
-matplotlib
-seaborn
-tqdm
-shap
-jupyter
+# Everything needed for the pipeline, notebooks, API/app and tests.
+# Dependencies are declared in pyproject.toml.
+-e .[notebooks,serve,dev]
