@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/shoaib-joo/conc-strength-predict/actions/workflows/ci.yml/badge.svg)](https://github.com/shoaib-joo/conc-strength-predict/actions/workflows/ci.yml)
 
+**[Try the live demo](https://conc-strength-predict-demo.onrender.com/)** (free hosting: the first load can take about a minute)
+
 An end-to-end machine learning project that predicts the compressive strength of a
 concrete mix from its recipe, using kernel and instance-based regressors (KNN, SVR,
 NuSVR). It covers the whole path from raw spreadsheets to a served model:
