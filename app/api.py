@@ -9,6 +9,7 @@ from functools import lru_cache
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 from concrete_strength import __version__
@@ -59,6 +60,9 @@ def get_bundle(dataset: str):
     except FileNotFoundError as exc:
         raise HTTPException(503, str(exc)) from exc
 
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse("/docs")
 
 @app.get("/health")
 def health():
